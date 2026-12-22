@@ -84,10 +84,12 @@ flowchart TD
 
 ## 📸 Demo
 
-VNIT Smart College Chatbot in action.
+<!-- VNIT Smart College Chatbot in action.
 
-![VNIT Smart College Chatbot Demo](assets/clip.gif)
-
+![VNIT Smart College Chatbot Demo](assets/clip.gif) -->
+<p align="center">
+  <img src="assets/clip.gif" width="900" alt="VNIT Smart College Chatbot Demo">
+</p>
 
 ---
 
