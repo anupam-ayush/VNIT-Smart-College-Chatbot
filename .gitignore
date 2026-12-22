@@ -1,0 +1,32 @@
+# Environment variables & secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Vector store caches & generated diagrams
+faiss_index/
+*.faiss
+*.pkl
+conditional_workflow.png
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+not_including/
